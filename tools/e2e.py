@@ -6,7 +6,7 @@ with sync_playwright() as p:
     c = p.chromium.launch_persistent_context(os.path.join(base, "profile"), channel="chrome", headless=True, viewport={"width": 440, "height": 900}, device_scale_factor=2,
         args=["--enable-unsafe-webgpu", "--enable-gpu", "--use-angle=d3d11"])
     g = c.pages[0]; g.on("console", lambda m: print("  [console]", m.type, m.text[:300]) if m.type in ("error",) else None); g.on("pageerror", lambda e: print("  [pageerror]", e))
-    g.goto("http://127.0.0.1:8765/"); g.wait_for_timeout(1500)
+    g.goto(os.environ.get("URL", "http://127.0.0.1:8765/")); g.wait_for_timeout(1500)
     g.click("nav button[data-v=setup]"); g.click(f".pick:has-text('{kind.title()}')"); g.screenshot(path=f"{base}/{kind}-setup.png")
     if g.locator(".go").count():
         t = time.time(); g.click(".go"); g.wait_for_timeout(5000); g.screenshot(path=f"{base}/downloading.png")
