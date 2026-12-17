@@ -1,0 +1,126 @@
+{
+ "format": 1,
+ "name": "Simple English Wikipedia",
+ "version": "da88ce7195c1",
+ "articles": 280890,
+ "bytes": 188084286,
+ "part": 41943040,
+ "impactMax": 6.0,
+ "built": "2026-12-16",
+ "files": [
+  {
+   "name": "text.bin",
+   "size": 112157699,
+   "parts": [
+    {
+     "n": "text.bin.000",
+     "s": 41943040,
+     "h": "0153c8b4d9f451ba4e3cb5ea107bc8fafa8037a3569a676faaf8d1cd7ab53a25"
+    },
+    {
+     "n": "text.bin.001",
+     "s": 41943040,
+     "h": "86d95d203e667ee1da754c6eca5c72ab9b1bde053cf41f869300a255308e6a4f"
+    },
+    {
+     "n": "text.bin.002",
+     "s": 28271619,
+     "h": "933e4eb4431128023c8764a0798c85cf41d52144ccff3fbb5fa4866af1a2ea05"
+    }
+   ]
+  },
+  {
+   "name": "postings.bin",
+   "size": 61810110,
+   "parts": [
+    {
+     "n": "postings.bin.000",
+     "s": 41943040,
+     "h": "76b0717e912ac19548d6b104b347cfcbcba2887c515dbe48676a1b5d6dcc815e"
+    },
+    {
+     "n": "postings.bin.001",
+     "s": 19867070,
+     "h": "e007566165ae833606e1f547eb2ff8f470c0f8524309cc87dc8bb4adc8f37bab"
+    }
+   ]
+  },
+  {
+   "name": "terms.bin",
+   "size": 3733076,
+   "parts": [
+    {
+     "n": "terms.bin.000",
+     "s": 3733076,
+     "h": "f9f9656d1d134de158372a70bbeeba8c5dd8fc2501d409240fe76da9611b89dc"
+    }
+   ]
+  },
+  {
+   "name": "titles.bin",
+   "size": 7551152,
+   "parts": [
+    {
+     "n": "titles.bin.000",
+     "s": 7551152,
+     "h": "195c77491e29014c294301ddd7273a5fce1a2185b4d6c09531239d271411af78"
+    }
+   ]
+  },
+  {
+   "name": "terms.idx",
+   "size": 108400,
+   "parts": [
+    {
+     "n": "terms.idx.000",
+     "s": 108400,
+     "h": "623a464bd5f3eceb4a95b1443211e68fbe1738a544b18026beb538936ef9499e"
+    }
+   ]
+  },
+  {
+   "name": "titles.idx",
+   "size": 180015,
+   "parts": [
+    {
+     "n": "titles.idx.000",
+     "s": 180015,
+     "h": "5d1d287edc4a3fa79b796572cbb39e503869e03d606896d6abc1ad1d11553a9c"
+    }
+   ]
+  },
+  {
+   "name": "blocks.bin",
+   "size": 15824,
+   "parts": [
+    {
+     "n": "blocks.bin.000",
+     "s": 15824,
+     "h": "023335a497b79486da45259f18d93c51d04b7a23a5b89b360284b0d47897c99b"
+    }
+   ]
+  },
+  {
+   "name": "docs.bin",
+   "size": 2247120,
+   "parts": [
+    {
+     "n": "docs.bin.000",
+     "s": 2247120,
+     "h": "29d5c11d0f0947f0c9d262f46081134be605ca501de361187fda44a1c89d54c9"
+    }
+   ]
+  },
+  {
+   "name": "prior.bin",
+   "size": 280890,
+   "parts": [
+    {
+     "n": "prior.bin.000",
+     "s": 280890,
+     "h": "158e1c7a43758031498bc72239ba8238c174b70ed023192c81b0d340253993f1"
+    }
+   ]
+  }
+ ]
+}

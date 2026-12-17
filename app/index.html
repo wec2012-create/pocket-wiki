@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pocket Wiki</title>
+<meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141816" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pocket Wiki">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1 id="heading">Ask</h1>
+  <button id="clear" class="quiet" hidden>New chat</button>
+</header>
+<main>
+  <section id="v-ask">
+    <div id="notice" hidden></div>
+    <div id="log" aria-live="polite"></div>
+    <div id="empty" hidden>
+      <p class="lead">Ask anything. It answers from the Wikipedia on your phone, even in airplane mode.</p>
+      <div id="ideas"></div>
+    </div>
+  </section>
+  <section id="v-read" hidden>
+    <input id="find" type="search" placeholder="Search articles" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search articles">
+    <div id="hits"></div>
+  </section>
+  <section id="v-setup" hidden></section>
+</main>
+<form id="composer">
+  <div id="thumb" hidden><img alt="Photo to ask about"><button type="button" id="unpic" aria-label="Remove photo">×</button></div>
+  <div class="row">
+    <button type="button" id="pic" aria-label="Add a photo"><svg viewBox="0 0 24 24"><path d="M4 8h3.2l1.5-2.4h6.6L16.800 8H20v11H4z"/><circle cx="12" cy="13.200" r="3.400"/></svg></button>
+    <textarea id="q" rows="1" placeholder="Ask a question" aria-label="Your question" enterkeyhint="send"></textarea>
+    <button id="send" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+  </div>
+  <input id="file" type="file" accept="image/*" hidden>
+</form>
+<nav>
+  <button data-v="ask"><svg viewBox="0 0 24 24"><path d="M4 5h16v11h-7l-4 4v-4H4z"/></svg>Ask</button>
+  <button data-v="read"><svg viewBox="0 0 24 24"><path d="M12 6.500C10 5 7 4.700 4 5v13c3-.3 6 0 8 1.500 2-1.500 5-1.800 8-1.500V5c-3-.3-6 0-8 1.500zm0 0v13"/></svg>Articles</button>
+  <button data-v="setup"><svg viewBox="0 0 24 24"><path d="M12 4v11m-4.500-4.500L12 15l4.500-4.500M5 19.500h14"/></svg>Storage</button>
+</nav>
+<dialog id="page"><div class="bar"><button id="back">Back</button></div><article></article></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
